@@ -1,2 +1,15 @@
+# build
+dist
+# dependencies
 node_modules
-.DS_Store
+# logs
+logs
+# temp
+temp
+# test
+test
+# test
+test
+# test
+test
+config.bat
